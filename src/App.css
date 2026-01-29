@@ -1,0 +1,335 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.app-container {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  background-color: #2d2d2d;
+  color: white;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.top-bar {
+  background-color: #444;
+  color: white;
+  padding: 10px;
+}
+
+.top-bar.dark {
+  background-color: #111;
+}
+
+.top-bar.light {
+  background-color: #f1f1f1;
+}
+/* Sidebar styling */
+.sidebar {
+  width: 250px;
+  background-color: #2d2d2d;
+  color: white;
+  padding: 20px;
+  height: 100vh; /* Full height */
+  position: fixed; /* Keep sidebar fixed */
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.sidebar ul li a:hover {
+  color: #4CAF50; /* Highlight color */
+}
+.wallet-page {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.wallet-page h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.wallet-info {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.wallet-info h3 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.transaction-buttons button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.transaction-buttons button:hover {
+  background-color: #45a049;
+}
+
+.transaction-history ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.transaction-history li {
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.transaction-history li span {
+  display: inline-block;
+  margin-right: 10px;
+}
+.settings-page {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.settings-page h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.setting-item {
+  margin: 20px 0;
+  font-size: 1rem;
+}
+
+.setting-item label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.setting-item input[type="checkbox"] {
+  margin-top: 10px;
+}
+
+.setting-item select {
+  padding: 8px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.settings-page.dark {
+  background-color: #333;
+  color: white;
+}
+
+.settings-page.light {
+  background-color: #fff;
+  color: black;
+}
+/* General Reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main container (flexbox for layout) */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: #2d2d2d;
+  color: white;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+/* Sidebar Logo */
+.sidebar-logo {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  color: #ecf0f1;
+  margin-bottom: 30px;
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #34495e;
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 5;  /* Ensure top bar is above content */
+  flex: 1;
+}
+
+.top-bar-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.top-bar-stats {
+  display: flex;
+  gap: 30px;
+  flex: 2;
+  justify-content: flex-end;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 250px; /* Adjust this based on sidebar width */
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  transition: margin-left 0.3s ease;
+  background-color: #fff;
+}
+
+/* Make Sidebar Collapsible (optional) */
+.sidebar.collapsed {
+  width: 60px;
+}
+
+.sidebar.collapsed h2 {
+  display: none;
+}
+
+.sidebar.collapsed ul li {
+  text-align: center;
+}
+
+.sidebar.collapsed ul li a {
+  font-size: 1.2rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    position: relative;
+  }
+
+  .top-bar {
+    padding: 10px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .sidebar-links {
+    flex-direction: column;
+    align-items: center;
+  }
+}
